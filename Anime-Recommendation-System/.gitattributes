@@ -1,0 +1,2 @@
+anime_dataset.csv filter=lfs diff=lfs merge=lfs -text
+anime_model.pkl filter=lfs diff=lfs merge=lfs -text
